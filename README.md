@@ -107,7 +107,7 @@ flowchart LR
 
 A mount point is a directory where the content of a device or partition becomes accessible.
 
-![Mount point example](images/mount_point.png)
+![Mount point example](https://github.com/Yuuuri01/BORN2BEROOT/blob/main/mount_point.png)
 
 ### User IDs
 
