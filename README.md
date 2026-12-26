@@ -113,7 +113,7 @@ A mount point is a directory where the content of a device or partition becomes 
 
 A process has a **real** user ID (who started it), an **effective** user ID (used for permission checks) and a **saved set-user-ID** (lets it switch back). This is how programs such as `sudo` and `passwd` get extra privileges.
 
-![How the user IDs change](images/user_ids.png)
+![How the user IDs change](https://github.com/Yuuuri01/BORN2BEROOT/blob/main/user_ids.png)
 
 ### Daemon
 
